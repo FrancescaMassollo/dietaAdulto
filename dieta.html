@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Nutricional para Protocolo Restrictivo</title>
+    <!-- Carga de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configuración para usar la fuente Inter -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7fafc;
+        }
+        /* Colores personalizados */
+        .color-si {
+            background-color: #d1fae5; /* Verde manzana claro */
+            color: #065f46; /* Verde oscuro para el texto */
+            border-left: 8px solid #34d399; /* Borde verde brillante */
+        }
+        .color-no {
+            background-color: #fee2e2; /* Rojo suave */
+            color: #991b1b; /* Rojo oscuro para el texto */
+            border-left: 8px solid #f87171; /* Borde rojo brillante */
+        }
+        .text-verde-manzana-dark {
+            color: #065f46;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'verde-manzana': '#34d399',
+                        'rojo-suave': '#f87171',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="p-4 sm:p-8">
+
+    <header class="text-center mb-8">
+        <h1 class="text-3xl sm:text-4xl font-extrabold text-gray-800 tracking-tight">
+            Protocolo de Alimentación Integral (85 Años, Argentina)
+        </h1>
+        <p class="text-lg text-gray-500 mt-2">
+            DM, HTN, Anemia, Hemorroides. <span class="font-bold text-blue-600">Límite Hídrico: 1.5 L/día.</span>
+        </p>
+    </header>
+
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+        <!-- ALIMENTOS SÍ (LUZ VERDE) -->
+        <section class="color-si p-6 rounded-xl shadow-2xl transition hover:shadow-3xl">
+            <h2 class="text-3xl font-black mb-4 flex items-center text-verde-manzana-dark">
+                <span class="mr-3 text-verde-manzana bg-white p-2 rounded-full shadow-lg">✅</span>
+                Alimentos que SÍ puede consumir
+            </h2>
+            <p class="mb-6 font-medium text-lg text-verde-manzana-dark">
+                Enfoque: Bajo IG, Bajo Sodio, Alto Hierro y Fibra Suave.
+            </p>
+
+            <!-- VEGETALES -->
+            <div class="space-y-5">
+                <h3 class="text-xl font-bold border-b border-verde-manzana pb-2 text-verde-manzana-dark">🥬 Héroes Vegetales y su Preparación (Fibra y Densidad)</h3>
+
+                <div class="bg-white p-4 rounded-lg shadow-md">
+                    <p class="font-semibold text-lg text-gray-800">CRUDOS (Máxima Frescura y Agua Oculta):</p>
+                    <p class="text-sm">
+                        <strong>Hojas Verdes Oscuras</strong> (Espinaca tierna, Rúcula, Radicheta), <strong>Lechuga</strong>, <strong>Pepino</strong>, <strong>Tomate</strong> (controlar por acidez si hay molestia).
+                    </p>
+                    <p class="text-xs italic mt-1 text-gray-600">Modo: Ensaladas simples. La Zanahoria rallada es buena fuente de fibra (en porción moderada por su IG).</p>
+                </div>
+
+                <div class="bg-white p-4 rounded-lg shadow-md">
+                    <p class="font-semibold text-lg text-gray-800">ASADOS / AL VAPOR (Bajo IG y Digestión Fácil):</p>
+                    <p class="text-sm">
+                        <strong>Brócoli, Coliflor, Repollitos de Bruselas, Zapallito</strong> (Zucchini), <strong>Berenjena</strong>, <strong>Pimiento</strong> (Morrón), <strong>Calabaza</strong> (Zapallo Anco).
+                    </p>
+                    <p class="text-xs italic mt-1 text-gray-600">Modo: Cocidos al vapor o al horno (asados) con aceite de oliva. **Evitar purés aguados** para mantener la densidad.</p>
+                </div>
+
+                <div class="bg-white p-4 rounded-lg shadow-md">
+                    <p class="font-semibold text-lg text-gray-800">LEGUMBRES y TUBÉRCULOS (Con Medida):</p>
+                    <p class="text-sm">
+                        <strong>Lentejas, Garbanzos</strong> (excelentes para Hierro no-hemo), <strong>Papa, Batata</strong> (Boniato).
+                    </p>
+                    <p class="text-xs italic mt-1 text-gray-600">Modo: Consumir en porciones pequeñas, secas (no en guisos/sopas con líquido) y con la mayor cantidad de fibra posible.</p>
+                </div>
+            </div>
+
+            <!-- PROTEÍNAS Y PREPARACIONES -->
+            <h3 class="text-xl font-bold border-b border-verde-manzana pb-2 mt-6 text-verde-manzana-dark">🥩 Proteínas y Preparaciones de Alta Densidad</h3>
+            <ul class="list-disc ml-5 space-y-2">
+                <li class="font-semibold"><strong>Huevo:</strong>  ¡Una fuente de densidad perfecta! Se puede comer 1 diario, cocido (duro) o revuelto, sin sal.</li>
+                <li class="font-semibold"><strong>Hígado</strong> (1-2 veces/semana): Máximo Hierro y B12 (fundamental para la anemia).</li>
+                <li><strong>Carnes Magras</strong> (Lomo, Peceto, Colita, Pollo sin piel): Al horno, plancha o parrilla.</li>
+                <li><strong>Pescados Magros</strong> (Merluza, Lenguado, Atún/Caballa al agua SIN SAL).</li>
+            </ul>
+
+            <div class="bg-white p-4 rounded-lg shadow-md mt-4 border-l-4 border-verde-manzana-dark">
+                <p class="font-semibold text-lg text-gray-800">PREPARACIONES CASERAS (MEDALLONES):</p>
+                <p class="text-sm">
+                    <strong>Medallones o Croquetas:</strong> Solo caseras, utilizando carnes magras o legumbres. Usar como ligantes <strong>harina de avena, quinoa, o huevo</strong>.
+                </p>
+                <p class="text-xs italic mt-1 text-gray-600">Modo: <strong>SIEMPRE</strong> al horno, a la plancha o cocidas al vapor. **NUNCA FRITAS ni rebozadas con pan rallado.**</p>
+            </div>
+
+            <!-- GRASAS Y FRUTAS -->
+            <h3 class="text-xl font-bold border-b border-verde-manzana pb-2 mt-6 text-verde-manzana-dark">🥑 Grasas Saludables y Frutas Seguras</h3>
+            <ul class="list-disc ml-5 space-y-2">
+                <li><strong>Aceite de Oliva/Girasol:</strong> Recomendado sumarle hasta 2 cucharadas soperas crudas a ensaladas o comidas para lubricación intestinal.</li>
+                <li><strong>Palta</strong> (Aguacate), <strong>Frutos Secos Sin Sal</strong> (Almendras, Nueces, Pistachos): En porciones controladas.</li>
+                <li><strong>Frutas de Bajo IG:</strong> Manzana, Pera, Frutillas (fresas), Naranja (la fruta entera), Pomelo.</li>
+                <li><strong>Granos Integrales:</strong> Quinoa, Avena, Pan de centeno 100% integral (porción medida).</li>
+            </ul>
+
+        </section>
+
+        <!-- ALIMENTOS NO (LUZ ROJA) -->
+        <section class="color-no p-6 rounded-xl shadow-2xl transition hover:shadow-3xl">
+            <h2 class="text-3xl font-black mb-4 flex items-center text-red-800">
+                <span class="mr-3 text-rojo-suave bg-white p-2 rounded-full shadow-lg">❌</span>
+                Alimentos Estrictamente PROHIBIDOS
+            </h2>
+            <p class="mb-6 font-medium text-lg text-red-800">
+                Riesgo: Disparo Glucémico (DM), Sobrecarga de Sodio (HTN) o Consumo Innecesario de Líquido.
+            </p>
+
+            <h3 class="text-xl font-bold border-b border-rojo-suave pb-2 text-red-800">🚫 El "Veneno" Dulce (Diabetes)</h3>
+            <ul class="list-disc ml-5 space-y-2">
+                <li><strong>Azúcares Ocultos:</strong> Miel, Jarabes, Azúcar de mesa, Panela, Fructosa aislada.</li>
+                <li><strong>Harinas Blancas Refinadas:</strong> Pan blanco, Tortas, Facturas, Galletas, Pastas de sémola.</li>
+                <li><strong>Bebidas Azucaradas:</strong> Gaseosas, Jugos de fruta industriales o naturales (por el azúcar concentrado y ausencia de fibra).</li>
+                <li><strong>Frutas de IG Muy Alto:</strong> Dátil, Uvas pasas, Higos secos.</li>
+                <li>**Cereales azucarados** o Muesli con azúcar.</li>
+            </ul>
+
+            <h3 class="text-xl font-bold border-b border-rojo-suave pb-2 mt-6 text-red-800">🧂 El Enemigo Silencioso (Hipertensión)</h3>
+            <ul class="list-disc ml-5 space-y-2">
+                <li><strong>Sal de mesa</strong> y Sal agregada en la cocción. (Usar especias naturales: orégano, pimienta, ajo, limón).</li>
+                <li><strong>Embutidos y Fiambres</strong> (Jamón cocido/crudo, Salchichas, Chorizos).</li>
+                <li><strong>Productos de Copetín</strong> (snacks, papas fritas envasadas, maní salado).</li>
+                <li><strong>Cubos de Caldo</strong> y Salsas Comerciales (Mayonesa, Ketchup).</li>
+                <li><strong>Quesos muy salados/duros:</strong> Preferir quesos frescos, Ricota o Queso Crema bajo en sodio.</li>
+                <li class="font-bold"><strong>Medallones/Rebozados Industriales:</strong> Alto en sodio, harinas y grasas trans. ¡PROHIBIDOS!</li>
+            </ul>
+
+            <h3 class="text-xl font-bold border-b border-rojo-suave pb-2 mt-6 text-red-800">💧 Ingesta Innecesaria de Líquido</h3>
+            <ul class="list-disc ml-5 space-y-2">
+                <li class="font-bold"><strong>Sopas, Caldos y Cremas Ligeras:</strong> Consumen la cuota de 1.5 L sin aportar calorías densas.</li>
+                <li>**Infusiones en exceso:** Café, Mate, Té (controlar el volumen total de agua usada).</li>
+                <li>**Leche y Yogur:** Cuentan dentro de los 1.5 L (máximo 500 ml/día y controlar el contenido de azúcar).</li>
+            </ul>
+        </section>
+
+    </div>
+
+    <!-- NOTA DE RESTRICCIÓN HÍDRICA (Discreta pero Crucial) -->
+    <footer class="max-w-6xl mx-auto mt-8 p-4 bg-blue-100 border-l-4 border-blue-500 text-blue-800 rounded-lg">
+        <h3 class="font-bold text-lg">Control Hídrico Diario (Ajustado)</h3>
+        <p>
+            El límite de <strong>1.5 Litros (1500 ml) de líquido libre</strong> al día es estricto e incluye agua, lácteos, infusiones, y jugos.
+            <strong>IMPORTANTE:</strong> El agua contenida en vegetales y frutas sólidas (¡como el brócoli y el pepino!) <strong>NO</strong> cuenta en este límite.
+        </p>
+    </footer>
+
+</body>
+</html>
